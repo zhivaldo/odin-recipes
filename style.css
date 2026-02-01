@@ -1,0 +1,28 @@
+body {
+  background-color: aliceblue;
+}
+
+h1 {
+  text-align: center;
+}
+
+a {
+  display: inline-block;
+  padding: 10px;
+}
+
+img {
+  display: block;
+  margin: auto;
+  /* padding-top: 20px; */
+}
+
+.recipe {
+  background-color: rgb(192, 235, 219);
+  text-align: center;
+  padding: 20px 0px;
+}
+
+li {
+  text-decoration: none;
+}
